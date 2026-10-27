@@ -15,7 +15,11 @@
     </a>
 </p>
 
-This is the official repo for VDD: Varied Drone Dataset for Semantic Segmentation (Journal of Visual Communication and Image Representation, 2025 June). [[arXiv](https://arxiv.org/abs/2305.13608)] [[JVCI](https://www.sciencedirect.com/science/article/pii/S1047320325000434)]
+This is the official repo for VDD: Varied Drone Dataset for Semantic Segmentation.
+
+VDD received the **Best Paper** Award from Journal of Visual Communication and Image Representation (JVCI) in 2025.
+
+[[arXiv](https://arxiv.org/abs/2305.13608)] [[JVCI](https://www.sciencedirect.com/science/article/pii/S1047320325000434)]
 
 ## Download Links
 This Dataset is only for non-commercial use. 
